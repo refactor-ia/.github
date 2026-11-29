@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/472): PR #472 fix(qa): refuse unsafe route tokens at the invocation boundary mergeado
+- `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/468): PR #468 docs(qa): stop using nan in route examples mergeado
+- `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/470): PR #470 feat(qa): edit and confirm routes in the configurator mergeado
+- `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/469): PR #469 feat(qa): read-only QA route table in the configurator mergeado
+- `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/commits): 5 commits
 - `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/463): PR #463 refactor(qa)!: drop nan placeholder role defaults mergeado
 - `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/461): PR #461 feat(qa): show effective role routes with qa routes mergeado
 - `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/460): PR #460 feat(qa): assign a model per role with qa setup --role mergeado
-- `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/467): PR #467 fix(qa): classify Pi responses against the route provider mergeado
-- `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/455): PR #455 fix(qa): check Pi auth for the resolved route provider mergeado
-- `2026-11-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/472): PR #472 fix(qa): refuse unsafe route tokens at the invocation boundary abierto
-- `2026-11-28` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/136): PR #136 feat(herdr): notifications, smart links, GitHub actions, veil and usage mergeado
-- `2026-11-28` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/135): PR #135 fix(herdr): keep agent card names short next to auto-named tabs mergeado
 
 **Últimos videos**
 
+- [Hacé una cosa bien y salí a venderla #shorts](https://www.youtube.com/watch?v=BiR6OMAPdFs) · @RefactorIADevs
 - [El contrato de error de tu API (y por qué un 404 puede mentir)](https://www.youtube.com/watch?v=CYWcBZ6WEKQ) · @RefactorIADevs
 - [Un 404 que le echaba la culpa al usuario #shorts](https://www.youtube.com/watch?v=vhn-cPYaeNw) · @RefactorIADevs
-- [Cuánto te aguantás con el sistema parado?](https://www.youtube.com/watch?v=KACvGN8tWY4) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
