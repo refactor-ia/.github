@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-01` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/477): PR #477 docs(architecture): define KISS and TEAR design principles abierto
+- `2026-11-30` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-11-30` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/139): PR #139 revert(zsh): drop pinned-pnpm PATH order and gentle-shell update wrapper mergeado
 - `2026-11-30` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3621): PR #3621 feat(voice): make the recording limit configurable abierto
 - `2026-11-30` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/138): PR #138 fix(zsh): copy root mod images when syncing Herdr homes abierto
 - `2026-11-30` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/137): PR #137 fix(herdr): reject invalid UTF-8 in sidebar records abierto
 - `2026-11-29` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/472): PR #472 fix(qa): refuse unsafe route tokens at the invocation boundary mergeado
-- `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/468): PR #468 docs(qa): stop using nan in route examples mergeado
-- `2026-11-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/470): PR #470 feat(qa): edit and confirm routes in the configurator mergeado
 
 **Últimos videos**
 
+- [Lo que la IA no probó también es evidencia #shorts](https://www.youtube.com/watch?v=K-Q4sUl9TGs) · @RefactorIADevs
+- [Engram™, Quorb y animaciones: herramientas de la comunidad](https://www.youtube.com/watch?v=G3ZWSjI9Qcg) · @RefactorIADevs
 - [Hacé una cosa bien y salí a venderla #shorts](https://www.youtube.com/watch?v=BiR6OMAPdFs) · @RefactorIADevs
-- [El contrato de error de tu API (y por qué un 404 puede mentir)](https://www.youtube.com/watch?v=CYWcBZ6WEKQ) · @RefactorIADevs
-- [Un 404 que le echaba la culpa al usuario #shorts](https://www.youtube.com/watch?v=vhn-cPYaeNw) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
