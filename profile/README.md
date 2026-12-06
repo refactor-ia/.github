@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-05` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
 - `2026-12-05` [refactor-ia/bidcraft](https://github.com/refactor-ia/bidcraft/pull/5): PR #5 feat: budget error contract, delete-safety and add-item bottom sheet (WU1-WU3) abierto
+- `2026-12-05` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 1 commit
 - `2026-12-04` [egdev6/antena](https://github.com/egdev6/antena/pull/408): PR #408 CI de macOS: tests de Rust y Baseline en macos-14 (#241) abierto
+- `2026-12-04` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 2 commits
 - `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/488): PR #488 docs(verification): record the published beta1 release evidence mergeado
 - `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-beta.1): Release v0.1.0-beta.1
 - `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/486): PR #486 docs(verification): record beta1 capability invocation and QA journey evidence mergeado
-- `2026-12-04` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/146): PR #146 feat(rex): Herdr-style left dock and right GitHub panel abierto
-- `2026-12-04` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 1 commit
-- `2026-12-04` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/144): PR #144 feat(rex): Herdr parity — tab naming, spaces and GitHub pickers abierto
 
 **Últimos videos**
 
+- [Design system: un super template para todo lo que hacés #shorts](https://www.youtube.com/watch?v=sx3T4FdpMmI) · @RefactorIADevs
 - [DevLog - RefactorIA](https://www.youtube.com/watch?v=jZgh4Go3iTk) · @RefactorIADevs
 - [DevLog - RefactorIA](https://www.youtube.com/watch?v=l6096cIQ_8Q) · @RefactorIADevs
-- [Product engineering y soft skills: lo que va a valer con IA](https://www.youtube.com/watch?v=8cne1bF3Aqk) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
