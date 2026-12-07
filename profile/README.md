@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-05` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3759): PR #3759 feat(intercom): LAN peer messaging between running sessions (#3664) abierto
+- `2026-12-07` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/493): PR #493 fix(qapi): report a pre-launch parent deadline as a timeout abierto
+- `2026-12-07` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/492): PR #492 fix(qapi): name symlinked catalog paths in the setup refusal abierto
+- `2026-12-05` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 2 commits
 - `2026-12-05` [refactor-ia/bidcraft](https://github.com/refactor-ia/bidcraft/pull/5): PR #5 feat: budget error contract, delete-safety and add-item bottom sheet (WU1-WU3) abierto
 - `2026-12-05` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 1 commit
 - `2026-12-04` [egdev6/antena](https://github.com/egdev6/antena/pull/408): PR #408 CI de macOS: tests de Rust y Baseline en macos-14 (#241) abierto
-- `2026-12-04` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 2 commits
-- `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/488): PR #488 docs(verification): record the published beta1 release evidence mergeado
-- `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-beta.1): Release v0.1.0-beta.1
-- `2026-12-04` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/486): PR #486 docs(verification): record beta1 capability invocation and QA journey evidence mergeado
+- `2026-12-04` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
 
 **Últimos videos**
 
+- [Sueldos, recruiters y carrera en IT: lo que no te dicen](https://www.youtube.com/watch?v=t-bQJKPutig) · @RefactorIADevs
 - [Design system: un super template para todo lo que hacés #shorts](https://www.youtube.com/watch?v=sx3T4FdpMmI) · @RefactorIADevs
 - [DevLog - RefactorIA](https://www.youtube.com/watch?v=jZgh4Go3iTk) · @RefactorIADevs
-- [DevLog - RefactorIA](https://www.youtube.com/watch?v=l6096cIQ_8Q) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
