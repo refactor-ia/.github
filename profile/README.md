@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3759): PR #3759 feat(intercom): LAN peer messaging between running sessions (#3664) abierto
-- `2026-12-07` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/493): PR #493 fix(qapi): report a pre-launch parent deadline as a timeout abierto
-- `2026-12-07` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/492): PR #492 fix(qapi): name symlinked catalog paths in the setup refusal abierto
-- `2026-12-05` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 2 commits
-- `2026-12-05` [refactor-ia/bidcraft](https://github.com/refactor-ia/bidcraft/pull/5): PR #5 feat: budget error contract, delete-safety and add-item bottom sheet (WU1-WU3) abierto
-- `2026-12-05` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 1 commit
-- `2026-12-04` [egdev6/antena](https://github.com/egdev6/antena/pull/408): PR #408 CI de macOS: tests de Rust y Baseline en macos-14 (#241) abierto
-- `2026-12-04` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
+- `2026-12-08` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3762): PR #3762 feat(intercom): a passive inbox that never wakes a session (#3664, slice 1/6) mergeado
+- `2026-12-07` [egdev6/antena](https://github.com/egdev6/antena/pull/409): PR #409 App universal de macOS con sidecar oficial de Node (#242) abierto
+- `2026-12-07` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3767): PR #3767 test(intercom): the bridge security surface, pinned by mutation (#3664, slice 6/6) abierto
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3766): PR #3766 feat(intercom): pinned outbound send and the local read batch (#3664, slice 5/6) abierto
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3765): PR #3765 feat(intercom): linked-machine configuration and the peer guide (#3664, slice 4/6) abierto
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3764): PR #3764 feat(intercom): the LAN bridge core, list and send only (#3664, slice 3/6) abierto
+- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3763): PR #3763 feat(serve): vendor auth, TLS and HTTP helpers from #3529 (#3664, slice 2/6) abierto
 
 **Últimos videos**
 
