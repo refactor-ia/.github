@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-08` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3762): PR #3762 feat(intercom): a passive inbox that never wakes a session (#3664, slice 1/6) mergeado
-- `2026-12-07` [egdev6/antena](https://github.com/egdev6/antena/pull/409): PR #409 App universal de macOS con sidecar oficial de Node (#242) abierto
-- `2026-12-07` [barbatdev/antena](https://github.com/barbatdev/antena/commits): 1 commit
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3767): PR #3767 test(intercom): the bridge security surface, pinned by mutation (#3664, slice 6/6) abierto
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3766): PR #3766 feat(intercom): pinned outbound send and the local read batch (#3664, slice 5/6) abierto
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3765): PR #3765 feat(intercom): linked-machine configuration and the peer guide (#3664, slice 4/6) abierto
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3764): PR #3764 feat(intercom): the LAN bridge core, list and send only (#3664, slice 3/6) abierto
-- `2026-12-07` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3763): PR #3763 feat(serve): vendor auth, TLS and HTTP helpers from #3529 (#3664, slice 2/6) abierto
+- `2026-12-09` [egdev6/antena](https://github.com/egdev6/antena/pull/408): PR #408 CI de macOS: tests de Rust y Baseline en macos-14 (#241) mergeado
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/501): PR #501 feat(constitution): lifecycle reporting, uninstall protection and amendment docs mergeado
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/500): PR #500 feat(constitution): project constitution guidance to every runtime mergeado
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/commits): 2 commits
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/499): PR #499 feat(constitution): read project constitution v1 with read/not_available/conflict mergeado
+- `2026-12-09` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807): PR #807 fix(session): a plain transcript click hands focus back to the composer abierto
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-beta.2): Release v0.1.0-beta.2
+- `2026-12-09` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/497): PR #497 feat: add Hermes Agent runtime target for skill installs mergeado
 
 **Últimos videos**
 
+- [El live más accidentado: OBS, YouTube y dos cortes de luz](https://www.youtube.com/watch?v=AnK9X-dOg-w) · @RefactorIADevs
+- [Imaginate un presupuesto con 50 líneas #shorts](https://www.youtube.com/watch?v=wUklPaPOkO0) · @RefactorIADevs
 - [Sueldos, recruiters y carrera en IT: lo que no te dicen](https://www.youtube.com/watch?v=t-bQJKPutig) · @RefactorIADevs
-- [Design system: un super template para todo lo que hacés #shorts](https://www.youtube.com/watch?v=sx3T4FdpMmI) · @RefactorIADevs
-- [DevLog - RefactorIA](https://www.youtube.com/watch?v=jZgh4Go3iTk) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
