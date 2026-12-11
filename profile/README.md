@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-10` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3844): PR #3844 feat(profiles): Use in this session binds unsaved edits as a private snapshot (#3840) mergeado
-- `2026-12-10` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3843): PR #3843 feat(profiles): record a private snapshot as a v1-additive explicit choice (#3840) mergeado
-- `2026-12-10` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 5 commits
-- `2026-12-10` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/970): PR #970 refactor(themes): single-source the theme rules and pin the phone theme contract abierto
-- `2026-12-10` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/968): PR #968 feat(remote): the phone web client follows the host's terminal theme abierto
-- `2026-12-10` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966): PR #966 refactor(themes): move the pure theme model into gentle-core (no behavior change) abierto
-- `2026-12-10` [egdev6/antena](https://github.com/egdev6/antena/pull/416): PR #416 Release macOS: jobs por plataforma y latest.json de 3 plataformas (#245) mergeado
-- `2026-12-10` [egdev6/antena](https://github.com/egdev6/antena/pull/417): PR #417 Validación macOS: guía de instalación/actualización desde el .dmg (#246) mergeado
+- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/57): PR #57 docs: add Built with NaN badge mergeado
+- `2026-10-16` [refactor-ia/refactor-ia.github.io](https://github.com/refactor-ia/refactor-ia.github.io/pull/39): PR #39 docs: add Built with NaN badge abierto
+- `2026-10-16` [refactor-ia/.github](https://github.com/refactor-ia/.github/pull/23): PR #23 docs: add Built with NaN badge abierto
+- `2026-10-16` [barbatdev/pi-packages](https://github.com/barbatdev/pi-packages/pull/11): PR #11 docs: add Built with NaN badge abierto
+- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/55): PR #55 chore(claude): remove temporary keychain diagnostics abierto
+- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2309): PR #2309 fix(agents): label live peers that predate discovery publication mergeado
+- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2307): PR #2307 feat(shell): theme roles dedicated to the usage gauges mergeado
+- `2026-10-16` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-alpha.16): Release v0.1.0-alpha.16
 
 **Últimos videos**
 
-- [El agente frenó para no tocar mi trabajo #shorts](https://www.youtube.com/watch?v=KHKwl6WdjF8) · @RefactorIADevs
-- [El live más accidentado: OBS, YouTube y dos cortes de luz](https://www.youtube.com/watch?v=AnK9X-dOg-w) · @RefactorIADevs
-- [Imaginate un presupuesto con 50 líneas #shorts](https://www.youtube.com/watch?v=wUklPaPOkO0) · @RefactorIADevs
+- [Le pedí Postmark y el agente agregó seguridad solo](https://www.youtube.com/watch?v=pBUprzpQWCo) · @RefactorIADevs
+- [Rediseñar una app fea con Claude Design (y la regresión que apareció)](https://www.youtube.com/watch?v=kBwcojVa7Ug) · @RefactorIADevs
+- [NaN.Builders Workspaces: cuánto cuestan y qué traen](https://www.youtube.com/watch?v=z8eZgdQrhJE) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
