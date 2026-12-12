@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/57): PR #57 docs: add Built with NaN badge mergeado
-- `2026-10-16` [refactor-ia/refactor-ia.github.io](https://github.com/refactor-ia/refactor-ia.github.io/pull/39): PR #39 docs: add Built with NaN badge abierto
-- `2026-10-16` [refactor-ia/.github](https://github.com/refactor-ia/.github/pull/23): PR #23 docs: add Built with NaN badge abierto
-- `2026-10-16` [barbatdev/pi-packages](https://github.com/barbatdev/pi-packages/pull/11): PR #11 docs: add Built with NaN badge abierto
-- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/55): PR #55 chore(claude): remove temporary keychain diagnostics abierto
-- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2309): PR #2309 fix(agents): label live peers that predate discovery publication mergeado
-- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2307): PR #2307 feat(shell): theme roles dedicated to the usage gauges mergeado
-- `2026-10-16` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-alpha.16): Release v0.1.0-alpha.16
+- `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3852): PR #3852 fix(profiles): a profiles screen no longer overwrites another session's saved change mergeado
+- `2026-12-11` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
+- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/commits): 7 commits
+- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/525): PR #525 docs(verification): record the approved size exception in the beta4 evidence mergeado
+- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/523): PR #523 docs(verification): record per-combination capability invocation evidence for beta4 mergeado
+- `2026-12-11` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807): PR #807 fix(session): a plain transcript click hands focus back to the composer mergeado
+- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/521): PR #521 docs(verification): record the published beta4 release evidence mergeado
+- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-beta.4): Release v0.1.0-beta.4
 
 **Últimos videos**
 
-- [Le pedí Postmark y el agente agregó seguridad solo](https://www.youtube.com/watch?v=pBUprzpQWCo) · @RefactorIADevs
-- [Rediseñar una app fea con Claude Design (y la regresión que apareció)](https://www.youtube.com/watch?v=kBwcojVa7Ug) · @RefactorIADevs
-- [NaN.Builders Workspaces: cuánto cuestan y qué traen](https://www.youtube.com/watch?v=z8eZgdQrhJE) · @RefactorIADevs
+- [Primero que revise, después desplegamos #shorts](https://www.youtube.com/watch?v=qBT4LwtUjO4) · @RefactorIADevs
+- [Off-topic del live: topless, chorizo y un brazo con látigo](https://www.youtube.com/watch?v=JQukS3AZqTI) · @RefactorIADevs
+- [El agente frenó para no tocar mi trabajo #shorts](https://www.youtube.com/watch?v=KHKwl6WdjF8) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
