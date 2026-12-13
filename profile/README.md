@@ -58,13 +58,13 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 ## Actividad reciente
 
 - `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3852): PR #3852 fix(profiles): a profiles screen no longer overwrites another session's saved change mergeado
+- `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
 - `2026-12-11` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/commits): 7 commits
 - `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/525): PR #525 docs(verification): record the approved size exception in the beta4 evidence mergeado
 - `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/523): PR #523 docs(verification): record per-combination capability invocation evidence for beta4 mergeado
 - `2026-12-11` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807): PR #807 fix(session): a plain transcript click hands focus back to the composer mergeado
 - `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/521): PR #521 docs(verification): record the published beta4 release evidence mergeado
-- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-beta.4): Release v0.1.0-beta.4
 
 **Últimos videos**
 
