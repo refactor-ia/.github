@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3906): PR #3906 feat(intercom): desktop app pairing methods (#3664, W6 4/4) abierto
+- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3905): PR #3905 feat(intercom): pick the other machine from your Tailscale devices (#3664, W6 3/4) abierto
+- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3904): PR #3904 feat(intercom): pair machines from a session (#3664, W6 2/4) abierto
+- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3903): PR #3903 feat(intercom): pairing core: pinned proof, pending credential, confirmation words (#3664, W6 1/4) abierto
+- `2026-12-13` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3852): PR #3852 fix(profiles): a profiles screen no longer overwrites another session's saved change mergeado
 - `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
 - `2026-12-11` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/commits): 7 commits
-- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/525): PR #525 docs(verification): record the approved size exception in the beta4 evidence mergeado
-- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/523): PR #523 docs(verification): record per-combination capability invocation evidence for beta4 mergeado
-- `2026-12-11` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/807): PR #807 fix(session): a plain transcript click hands focus back to the composer mergeado
-- `2026-12-11` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/521): PR #521 docs(verification): record the published beta4 release evidence mergeado
 
 **Últimos videos**
 
