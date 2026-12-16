@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3906): PR #3906 feat(intercom): desktop app pairing methods (#3664, W6 4/4) abierto
-- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3905): PR #3905 feat(intercom): pick the other machine from your Tailscale devices (#3664, W6 3/4) abierto
-- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3904): PR #3904 feat(intercom): pair machines from a session (#3664, W6 2/4) abierto
-- `2026-12-14` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3903): PR #3903 feat(intercom): pairing core: pinned proof, pending credential, confirmation words (#3664, W6 1/4) abierto
-- `2026-12-13` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3852): PR #3852 fix(profiles): a profiles screen no longer overwrites another session's saved change mergeado
-- `2026-12-12` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
-- `2026-12-11` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
+- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/57): PR #57 docs: add Built with NaN badge mergeado
+- `2026-10-16` [refactor-ia/refactor-ia.github.io](https://github.com/refactor-ia/refactor-ia.github.io/pull/39): PR #39 docs: add Built with NaN badge abierto
+- `2026-10-16` [refactor-ia/.github](https://github.com/refactor-ia/.github/pull/23): PR #23 docs: add Built with NaN badge abierto
+- `2026-10-16` [barbatdev/pi-packages](https://github.com/barbatdev/pi-packages/pull/11): PR #11 docs: add Built with NaN badge abierto
+- `2026-10-16` [refactor-ia/streamdeck-nan](https://github.com/refactor-ia/streamdeck-nan/pull/55): PR #55 chore(claude): remove temporary keychain diagnostics abierto
+- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2309): PR #2309 fix(agents): label live peers that predate discovery publication mergeado
+- `2026-10-16` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/2307): PR #2307 feat(shell): theme roles dedicated to the usage gauges mergeado
+- `2026-10-16` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/releases/tag/v0.1.0-alpha.16): Release v0.1.0-alpha.16
 
 **Últimos videos**
 
-- [Primero que revise, después desplegamos #shorts](https://www.youtube.com/watch?v=qBT4LwtUjO4) · @RefactorIADevs
-- [Off-topic del live: topless, chorizo y un brazo con látigo](https://www.youtube.com/watch?v=JQukS3AZqTI) · @RefactorIADevs
-- [El agente frenó para no tocar mi trabajo #shorts](https://www.youtube.com/watch?v=KHKwl6WdjF8) · @RefactorIADevs
+- [Le pedí Postmark y el agente agregó seguridad solo](https://www.youtube.com/watch?v=pBUprzpQWCo) · @RefactorIADevs
+- [Rediseñar una app fea con Claude Design (y la regresión que apareció)](https://www.youtube.com/watch?v=kBwcojVa7Ug) · @RefactorIADevs
+- [NaN.Builders Workspaces: cuánto cuestan y qué traen](https://www.youtube.com/watch?v=z8eZgdQrhJE) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
