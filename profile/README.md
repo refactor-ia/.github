@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3989): PR #3989 feat(profiles): check the snapshot source before saving and add Save as mergeado
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 4 commits
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3985): PR #3985 feat(desktop-rpc): expose B2 profile drafts and per-profile save abierto
-- `2026-12-18` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3951): PR #3951 feat(profiles): Make default asks which version mergeado
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3950): PR #3950 feat(profiles): r reverts the shown tab mergeado
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3949): PR #3949 feat(profiles): show the private snapshot on its session tab mergeado
-- `2026-12-18` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3948): PR #3948 feat(profiles): keep per-session tab drafts across panel visits mergeado
+- `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4022): PR #4022 abierto
+- `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4006): PR #4006 mergeado
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3761): PR #3761 mergeado
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3763): PR #3763 mergeado
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3764): PR #3764 mergeado
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3765): PR #3765 mergeado
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3766): PR #3766 mergeado
 
 **Últimos videos**
 
