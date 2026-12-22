@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-21` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966): PR #966 refactor(themes): move the pure theme model into gentle-core (no behavior change) mergeado
+- `2026-12-21` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4037): PR #4037 fix(profiles): fixes from the B4 acceptance run abierto
+- `2026-12-21` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4022): PR #4022 feat(profiles): compare the shown table with its saved definition mergeado
 - `2026-12-20` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4022): PR #4022 feat(profiles): compare the shown table with its saved definition abierto
 - `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 1 commit
 - `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4006): PR #4006 fix(profiles): clarify refresh and pinned Make default wording mergeado
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 29 commits
+- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 30 commits
 - `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3761): PR #3761 feat(intercom): LAN peer messaging between running sessions (#3664) — chain tracker mergeado
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3763): PR #3763 feat(serve): vendor auth, TLS and HTTP helpers from #3529 (#3664, slice 2/6) mergeado
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3764): PR #3764 feat(intercom): the LAN bridge core, list and send only (#3664, slice 3/6) mergeado
 
 **Últimos videos**
 
