@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-21` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/966): PR #966 refactor(themes): move the pure theme model into gentle-core (no behavior change) mergeado
-- `2026-12-21` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4037): PR #4037 fix(profiles): fixes from the B4 acceptance run abierto
-- `2026-12-21` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4022): PR #4022 feat(profiles): compare the shown table with its saved definition mergeado
-- `2026-12-20` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 1 commit
-- `2026-12-20` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4006): PR #4006 fix(profiles): clarify refresh and pinned Make default wording mergeado
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 30 commits
-- `2026-12-19` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/3761): PR #3761 feat(intercom): LAN peer messaging between running sessions (#3664) — chain tracker mergeado
+- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4054): PR #4054 fix(profiles): refuse a stale Make default before asking to confirm mergeado
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 3 commits
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4065): PR #4065 feat(intercom): send a local text file to a linked machine (#3664, F1 10/10) abierto
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4064): PR #4064 feat(intercom): send up to 1 MiB after one consent (#3664, F1 9/10) abierto
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4063): PR #4063 feat(intercom): retry lost parts of a large message (#3664, F1 8/10) abierto
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4062): PR #4062 fix(orchestrator): limit the preview in outgoing message cards (#3664, F1 7/10) abierto
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4061): PR #4061 feat(intercom): deliver messages over 64 KiB as attachments (#3664, F1 6/10) abierto
+- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4060): PR #4060 feat(intercom): keep oversized messages as private files (#3664, F1 5/10) abierto
 
 **Últimos videos**
 
