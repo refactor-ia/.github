@@ -57,20 +57,20 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
+- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4082): PR #4082 fix(profiles): let --model win over the profile's orchestrator at startup mergeado
 - `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4054): PR #4054 fix(profiles): refuse a stale Make default before asking to confirm mergeado
 - `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 3 commits
+- `2026-12-22` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/commits): 1 commit
 - `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4065): PR #4065 feat(intercom): send a local text file to a linked machine (#3664, F1 10/10) abierto
 - `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4064): PR #4064 feat(intercom): send up to 1 MiB after one consent (#3664, F1 9/10) abierto
 - `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4063): PR #4063 feat(intercom): retry lost parts of a large message (#3664, F1 8/10) abierto
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4062): PR #4062 fix(orchestrator): limit the preview in outgoing message cards (#3664, F1 7/10) abierto
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4061): PR #4061 feat(intercom): deliver messages over 64 KiB as attachments (#3664, F1 6/10) abierto
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4060): PR #4060 feat(intercom): keep oversized messages as private files (#3664, F1 5/10) abierto
 
 **Últimos videos**
 
+- [267 algoritmos en 37 ms: cuándo NO poner IA](https://www.youtube.com/watch?v=WFZlMRBh0JY) · @RefactorIADevs
 - [Ya delegamos lo que no revisamos #shorts](https://www.youtube.com/watch?v=Ao38X3QIt0E) · @RefactorIADevs
 - [Primero que revise, después desplegamos #shorts](https://www.youtube.com/watch?v=qBT4LwtUjO4) · @RefactorIADevs
-- [Off-topic del live: topless, chorizo y un brazo con látigo](https://www.youtube.com/watch?v=JQukS3AZqTI) · @RefactorIADevs
 
 Toda la actividad en [refactoria.dev/now](https://refactoria.dev/now). Se actualiza una vez por día.
 <!-- activity:end -->
