@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
+- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 1 commit
+- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/156): PR #156 feat(gs): install the gpui app from main during gs sync mergeado
+- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/155): PR #155 fix(gs): build gs and gpui from own checkouts of main mergeado
+- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/151): PR #151 fix(gs): route gentle-shell upgrade GitHub API calls through gh mergeado
+- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/150): PR #150 feat(gs): build the gpui desktop app during gs sync mergeado
+- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 3 commits
 - `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4082): PR #4082 fix(profiles): let --model win over the profile's orchestrator at startup mergeado
 - `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4054): PR #4054 fix(profiles): refuse a stale Make default before asking to confirm mergeado
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 3 commits
-- `2026-12-22` [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui/commits): 1 commit
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4065): PR #4065 feat(intercom): send a local text file to a linked machine (#3664, F1 10/10) abierto
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4064): PR #4064 feat(intercom): send up to 1 MiB after one consent (#3664, F1 9/10) abierto
-- `2026-12-22` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4063): PR #4063 feat(intercom): retry lost parts of a large message (#3664, F1 8/10) abierto
 
 **Últimos videos**
 
