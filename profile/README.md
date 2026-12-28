@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
+- `2026-12-28` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/157): PR #157 fix(gs): keep the workshop clone on Pi's latest release mergeado
+- `2026-12-26` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-12-25` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 7 commits
 - `2026-12-25` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
 - `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 2 commits
 - `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/156): PR #156 feat(gs): install the gpui app from main during gs sync mergeado
 - `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/155): PR #155 fix(gs): build gs and gpui from own checkouts of main mergeado
 - `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/151): PR #151 fix(gs): route gentle-shell upgrade GitHub API calls through gh mergeado
-- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/150): PR #150 feat(gs): build the gpui desktop app during gs sync mergeado
-- `2026-12-23` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 3 commits
 
 **Últimos videos**
 
