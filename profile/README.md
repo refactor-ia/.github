@@ -57,14 +57,14 @@ Traé tu contexto, tus preguntas y lo que aprendiste en el camino. El objetivo e
 <!-- activity:start -->
 ## Actividad reciente
 
-- `2026-12-28` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/157): PR #157 fix(gs): keep the workshop clone on Pi's latest release mergeado
-- `2026-12-26` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-25` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 7 commits
-- `2026-12-25` [refactor-ia/.github](https://github.com/refactor-ia/.github/commits): 1 commit
-- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/commits): 2 commits
-- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/156): PR #156 feat(gs): install the gpui app from main during gs sync mergeado
-- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/155): PR #155 fix(gs): build gs and gpui from own checkouts of main mergeado
-- `2026-12-24` [barbatdev/cortex-dotfiles](https://github.com/barbatdev/cortex-dotfiles/pull/151): PR #151 fix(gs): route gentle-shell upgrade GitHub API calls through gh mergeado
+- `2026-12-29` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/529): PR #529 fix(qa): refuse incomplete setup and invalid role profiles abierto
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/commits): 2 commits
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4141): PR #4141 feat(intercom): suggest the other machine's name and revoke the credential a re-pairing replaces (#3664, W6 split 5/6) abierto
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4140): PR #4140 fix(intercom): start a serve when turning the intercom on with none running (#3664, W6 split 4/6) abierto
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4139): PR #4139 feat(intercom): let the agent ask to turn the intercom on, and move the pairing serve (#3664, W6 split 3/6) abierto
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4138): PR #4138 fix(intercom): show the serve default, explain blocked ports and serve in the session's home (#3664, W6 split 2/6) abierto
+- `2026-12-28` [Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell/pull/4137): PR #4137 fix(intercom): bind the pairing words to both sides' nonces (#3664, W6 split 1/6) abierto
+- `2026-12-28` [refactor-ia/cortex](https://github.com/refactor-ia/cortex/pull/528): PR #528 docs(verification): record the Pi backend parity evidence for E11 mergeado
 
 **Últimos videos**
 
